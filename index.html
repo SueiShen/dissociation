@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>解離 Dissociation｜獨立遊戲專題</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ 固定標題列 ============ -->
+  <header class="site-header" id="top">
+    <a class="logo" href="#hero" aria-label="回到頂部">
+      <!-- 替換：把 logo 圖片放進 assets/images/，並修改下方 src -->
+      <img src="assets/images/logo.svg" alt="遊戲 Logo">
+    </a>
+    <button class="nav-toggle" aria-label="開啟選單" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav">
+      <a href="#world">世界觀</a>
+      <a href="#characters">角色</a>
+      <a href="#gallery">CG 展示</a>
+      <a href="#concept">創作理念</a>
+      <a href="#credits">感謝名單</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ 主視覺 ============ -->
+    <section class="hero" id="hero">
+      <img class="hero-bg" src="assets/images/hero.svg" alt="">
+      <!-- 消散棋盤格裝飾（由 js/main.js 繪製），不需要可整行刪除 -->
+      <canvas class="hero-checker" aria-hidden="true"></canvas>
+      <div class="hero-content">
+        <p class="hero-kicker">INDEPENDENT GAME PROJECT</p>
+        <h1 class="hero-title">
+          <span class="title-zh">解離</span>
+          <span class="title-en">DISSOCIATION</span>
+        </h1>
+        <p class="hero-tagline">【一句話標語佔位：在這裡放上遊戲的核心宣傳語】</p>
+        <a class="btn" href="#world">開始探索</a>
+      </div>
+      <a class="scroll-hint" href="#world" aria-label="往下捲動"></a>
+    </section>
+
+    <!-- ============ 1. 世界觀簡介 ============ -->
+    <section class="section" id="world">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-no">01</span>
+          <h2>世界觀簡介</h2>
+          <p class="section-en">WORLD</p>
+        </header>
+        <div class="world-grid">
+          <div class="world-text reveal">
+            <h3>【世界名稱 / 章節標題】</h3>
+            <p>【世界觀段落一佔位。描述故事發生的時代、地點與整體氛圍。】Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            <p>【世界觀段落二佔位。描述衝突、勢力或核心謎題。】Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            <ul class="world-facts">
+              <li><span>類型</span>【遊戲類型】</li>
+              <li><span>平台</span>【PC / 其他】</li>
+              <li><span>引擎</span>【Unity / Unreal / 其他】</li>
+              <li><span>遊玩時間</span>【約 X 小時】</li>
+            </ul>
+          </div>
+          <figure class="world-image reveal">
+            <img src="assets/images/world.svg" alt="世界觀插圖">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 2. 角色立繪 + 簡介 ============ -->
+    <section class="section section-alt" id="characters">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-no">02</span>
+          <h2>角色介紹</h2>
+          <p class="section-en">CHARACTERS</p>
+        </header>
+
+        <div class="char-stage reveal">
+          <!--
+            每個角色一個 .char-panel，用 data-thumb 指定左側頭像。
+            新增角色：複製一整段 <article class="char-panel"> 即可，選單會自動產生。
+          -->
+          <div class="char-panels">
+            <article class="char-panel" data-thumb="assets/images/characters/char1-thumb.svg">
+              <figure class="char-portrait"><img src="assets/images/characters/char1.svg" alt="角色一立繪"></figure>
+              <div class="char-info">
+                <p class="char-en">CHARACTER NAME 01</p>
+                <h3 class="char-name">角色名稱一</h3>
+                <dl class="char-meta">
+                  <div><dt>年齡</dt><dd>【??】</dd></div>
+                  <div><dt>身分</dt><dd>【職業 / 定位】</dd></div>
+                  <div><dt>CV</dt><dd>【配音員】</dd></div>
+                </dl>
+                <p class="char-quote">「【角色代表台詞佔位】」</p>
+                <p>【角色簡介佔位。描述外貌、個性、背景故事與在劇情中的角色。】Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p>
+              </div>
+            </article>
+
+            <article class="char-panel" data-thumb="assets/images/characters/char2-thumb.svg">
+              <figure class="char-portrait"><img src="assets/images/characters/char2.svg" alt="角色二立繪"></figure>
+              <div class="char-info">
+                <p class="char-en">CHARACTER NAME 02</p>
+                <h3 class="char-name">角色名稱二</h3>
+                <dl class="char-meta">
+                  <div><dt>年齡</dt><dd>【??】</dd></div>
+                  <div><dt>身分</dt><dd>【職業 / 定位】</dd></div>
+                  <div><dt>CV</dt><dd>【配音員】</dd></div>
+                </dl>
+                <p class="char-quote">「【角色代表台詞佔位】」</p>
+                <p>【角色簡介佔位。】Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+              </div>
+            </article>
+
+            <article class="char-panel" data-thumb="assets/images/characters/char3-thumb.svg">
+              <figure class="char-portrait"><img src="assets/images/characters/char3.svg" alt="角色三立繪"></figure>
+              <div class="char-info">
+                <p class="char-en">CHARACTER NAME 03</p>
+                <h3 class="char-name">角色名稱三</h3>
+                <dl class="char-meta">
+                  <div><dt>年齡</dt><dd>【??】</dd></div>
+                  <div><dt>身分</dt><dd>【職業 / 定位】</dd></div>
+                  <div><dt>CV</dt><dd>【配音員】</dd></div>
+                </dl>
+                <p class="char-quote">「【角色代表台詞佔位】」</p>
+                <p>【角色簡介佔位。】Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+              </div>
+            </article>
+
+            <article class="char-panel" data-thumb="assets/images/characters/char4-thumb.svg">
+              <figure class="char-portrait"><img src="assets/images/characters/char4.svg" alt="角色四立繪"></figure>
+              <div class="char-info">
+                <p class="char-en">CHARACTER NAME 04</p>
+                <h3 class="char-name">角色名稱四</h3>
+                <dl class="char-meta">
+                  <div><dt>年齡</dt><dd>【??】</dd></div>
+                  <div><dt>身分</dt><dd>【職業 / 定位】</dd></div>
+                  <div><dt>CV</dt><dd>【配音員】</dd></div>
+                </dl>
+                <p class="char-quote">「【角色代表台詞佔位】」</p>
+                <p>【角色簡介佔位。】Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+              </div>
+            </article>
+          </div>
+          <nav class="char-tabs" aria-label="選擇角色"></nav>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. CG 展示 ============ -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-no">03</span>
+          <h2>CG 展示</h2>
+          <p class="section-en">GALLERY</p>
+        </header>
+        <!-- 新增 CG：複製一個 <figure class="cg-item">，點擊即可放大瀏覽 -->
+        <div class="cg-grid">
+          <figure class="cg-item reveal"><img src="assets/images/cg/cg1.svg" alt="CG 1"><figcaption>【CG 標題 1】</figcaption></figure>
+          <figure class="cg-item reveal"><img src="assets/images/cg/cg2.svg" alt="CG 2"><figcaption>【CG 標題 2】</figcaption></figure>
+          <figure class="cg-item reveal"><img src="assets/images/cg/cg3.svg" alt="CG 3"><figcaption>【CG 標題 3】</figcaption></figure>
+          <figure class="cg-item reveal"><img src="assets/images/cg/cg4.svg" alt="CG 4"><figcaption>【CG 標題 4】</figcaption></figure>
+          <figure class="cg-item reveal"><img src="assets/images/cg/cg5.svg" alt="CG 5"><figcaption>【CG 標題 5】</figcaption></figure>
+          <figure class="cg-item reveal"><img src="assets/images/cg/cg6.svg" alt="CG 6"><figcaption>【CG 標題 6】</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. 創作理念 ============ -->
+    <section class="section section-alt" id="concept">
+      <div class="container narrow">
+        <header class="section-head">
+          <span class="section-no">04</span>
+          <h2>創作理念</h2>
+          <p class="section-en">CONCEPT</p>
+        </header>
+        <blockquote class="concept-quote reveal">【核心理念一句話佔位，例如：我們想探討的是……】</blockquote>
+        <div class="concept-points">
+          <div class="concept-point reveal">
+            <span class="concept-index">I</span>
+            <h3>【理念主題一】</h3>
+            <p>【說明創作動機或想傳達的主題。】Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          </div>
+          <div class="concept-point reveal">
+            <span class="concept-index">II</span>
+            <h3>【理念主題二】</h3>
+            <p>【說明美術風格、敘事手法或玩法設計的取向。】Sed do eiusmod tempor incididunt ut labore.</p>
+          </div>
+          <div class="concept-point reveal">
+            <span class="concept-index">III</span>
+            <h3>【理念主題三】</h3>
+            <p>【說明希望玩家獲得的體驗或反思。】Ut enim ad minim veniam, quis nostrud exercitation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. 協作者感謝 ============ -->
+    <section class="section" id="credits">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-no">05</span>
+          <h2>協作者感謝</h2>
+          <p class="section-en">CREDITS</p>
+        </header>
+        <div class="team-grid">
+          <div class="member reveal"><img src="assets/images/team/member1.svg" alt=""><h3>【姓名】</h3><p>【企劃 / 劇本】</p></div>
+          <div class="member reveal"><img src="assets/images/team/member2.svg" alt=""><h3>【姓名】</h3><p>【程式】</p></div>
+          <div class="member reveal"><img src="assets/images/team/member3.svg" alt=""><h3>【姓名】</h3><p>【角色美術】</p></div>
+          <div class="member reveal"><img src="assets/images/team/member4.svg" alt=""><h3>【姓名】</h3><p>【場景美術】</p></div>
+          <div class="member reveal"><img src="assets/images/team/member5.svg" alt=""><h3>【姓名】</h3><p>【音樂 / 音效】</p></div>
+          <div class="member reveal"><img src="assets/images/team/member6.svg" alt=""><h3>【姓名】</h3><p>【指導老師】</p></div>
+        </div>
+        <div class="thanks reveal">
+          <h3>特別感謝</h3>
+          <p>【特別感謝的人員、單位或素材來源佔位】</p>
+          <p class="thanks-list">【名字】・【名字】・【名字】・【名字】・【名字】</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 《解離》【團隊名稱】 · 【學校 / 系所】 專題作品</p>
+    <a href="#hero" class="to-top">回到頂部 ↑</a>
+  </footer>
+
+  <!-- CG 放大檢視 -->
+  <div class="lightbox" aria-hidden="true">
+    <button class="lb-close" aria-label="關閉">×</button>
+    <button class="lb-prev" aria-label="上一張">‹</button>
+    <figure><img src="" alt=""><figcaption></figcaption></figure>
+    <button class="lb-next" aria-label="下一張">›</button>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
